@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <reportName>Bookstore API Automation</reportName>
+        <documentTitle>Extent Report</documentTitle>
+        <theme>standard</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>HTTPS</protocol>
+    </configuration>
+</extentreports>
+
+
